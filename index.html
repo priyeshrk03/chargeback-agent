@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Priyesh Singh · Chargeback dispute agents for Stripe &amp; Shopify merchants</title>
-<meta name="description" content="Independent freelancer who builds AI chargeback dispute agents for Stripe and Shopify merchants. Evidence pulled automatically, response drafted per reason code, you approve every submission in Slack.">
+<title>Priyesh Singh · Chargeback dispute agent for Stripe &amp; Shopify brands</title>
+<meta name="description" content="Win more chargebacks and keep your dispute rate under the 1.5% Shopify payout-hold line, without giving up 25–30% of every win. Start with a free dispute leak audit.">
 <style>
 :root{--ink:#14202e;--mut:#556273;--line:#e3e8ee;--bg:#f7f9fb;--acc:#1f5fbf;--acc2:#0d3a7a;--ok:#1d7a4d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -12,142 +12,144 @@ body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Ro
 a{color:var(--acc)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
 header.top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-.brand{font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;gap:12px}
+.brand{font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--ink);white-space:nowrap}
 .brand span{color:var(--mut);font-weight:500}
 nav a{margin-left:18px;color:var(--mut);text-decoration:none;font-size:14px}nav a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600}
 .btn:hover{background:var(--acc2)}
+.btn.sm{padding:8px 14px;font-size:14px}
 .btn.ghost{background:#fff;color:var(--acc);border:1px solid #c9d6ea}
-.hero{padding:72px 0 56px;background:linear-gradient(180deg,#f3f7fd,#fff)}
-.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;max-width:820px}
-.hero p.lead{font-size:19px;color:var(--mut);max-width:720px;margin:0 0 28px}
-.hero .ctas a{margin:0 10px 10px 0}
+.hero{padding:72px 0 60px;background:linear-gradient(180deg,#f3f7fd,#fff)}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:14px 0 18px;max-width:860px}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:740px;margin:0 0 28px}
 .small{font-size:13px;color:var(--mut)}
 section{padding:60px 0;border-top:1px solid var(--line)}
 section h2{font-size:28px;letter-spacing:-.01em;margin:0 0 10px}
 section p.sub{color:var(--mut);margin:0 0 30px;max-width:720px}
 .grid{display:grid;gap:18px}
-.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .card{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff}
 .card h3{margin:0 0 8px;font-size:18px}
-.stat{font-size:30px;font-weight:700;color:var(--acc2);letter-spacing:-.02em}
-.src{font-size:12px;color:var(--mut)}
-.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:10px 0 18px}
-.step{flex:1 1 150px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;position:relative;margin:6px 14px 6px 0}
-.step:not(:last-child):after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--acc);font-weight:700}
-.step b{display:block;font-size:14px;margin-bottom:4px}
-.step span{font-size:13px;color:var(--mut)}
-.step.human{background:#eef8f2;border-color:#bfe3cf}
-.price{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:6px 0}
-.price small{font-size:15px;color:var(--mut);font-weight:500}
+.card p{margin:0 0 6px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#e8f0fc;color:var(--acc2);font-weight:700;margin-bottom:10px}
+.effort{font-size:12px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
 ul.ticks{padding:0;list-style:none;margin:14px 0}
 ul.ticks li{padding-left:24px;position:relative;margin:7px 0}
 ul.ticks li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
 .tag{display:inline-block;font-size:12px;font-weight:600;background:#e8f0fc;color:var(--acc2);padding:3px 9px;border-radius:99px}
-.free{background:var(--bg)}
+.alt{background:var(--bg)}
+.price{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:6px 0}
+.price small{font-size:15px;color:var(--mut);font-weight:500}
+.compare{margin-top:22px;border-left:4px solid var(--acc);background:#fff;border-radius:8px;padding:16px 20px}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.steps .card.human{background:#eef8f2;border-color:#bfe3cf}
 details{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:10px 0;background:#fff}
 summary{cursor:pointer;font-weight:600}
 details p{margin:10px 0 0;color:#2c3a4a}
 .about{display:grid;grid-template-columns:1fr 2fr;gap:28px}
-@media(max-width:760px){.about{grid-template-columns:1fr}nav{display:none}.step:after{display:none}}
+@media(max-width:760px){nav .btn{display:none}.about{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero{padding:48px 0 44px}section{padding:44px 0}}
 .cta{background:#0f2442;color:#fff;border:0}
 .cta h2{color:#fff}.cta p{color:#c6d3e6}
 .cta .btn{background:#fff;color:#0f2442}.cta .btn.ghost{background:transparent;color:#fff;border-color:#4b6487}
+.cta .btns a{margin:0 10px 10px 0}
 footer{padding:26px 0;color:var(--mut);font-size:13px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="#">Priyesh Singh <span>· Chargeback dispute agents</span></a>
-<nav><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#offers">Offers</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+<a class="brand" href="#">Priyesh Singh <span>· Chargeback dispute agent</span></a>
+<nav><a href="#audit">Free audit</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="btn sm" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20leak%20audit">Get a free dispute leak audit</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
-<span class="tag">Independent freelancer · Stripe &amp; Shopify merchants</span>
-<h1>Stop losing chargebacks you could have won.</h1>
-<p class="lead">I build AI dispute agents that gather the evidence from your own systems, draft a response matched to the dispute reason, and send it to you in Slack. Nothing is submitted until a person on your team approves it.</p>
-<div class="ctas">
-<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20mini-audit">Get a free dispute mini-audit</a>
-<a class="btn ghost" href="#offers">See offers &amp; pricing</a>
-</div>
-<p class="small">The mini-audit uses only what's public on your site (checkout, policies, receipts language). No access needed.</p>
+<span class="tag">For Stripe &amp; Shopify subscription and DTC brands</span>
+<h1>Win more chargebacks and keep your dispute rate under the 1.5% Shopify payout-hold line, without giving up 25–30% of every win.</h1>
+<p class="lead">I build a dispute agent that runs in your own Stripe or Shopify account. It pulls evidence from your helpdesk, app and shipping data, drafts a response for each reason code, and waits for you to approve it. You pay a flat fee instead of a cut of every win.</p>
+<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20leak%20audit">Get a free dispute leak audit</a>
+<p class="small" style="margin-top:14px">Start with no access at all, a read-only dispute export, or a 15-minute call. If you don't need me, I'll tell you.</p>
 </div></div>
 
-<section id="problem"><div class="wrap">
-<h2>Why lost disputes cost more than the sale</h2>
-<p class="sub">Disputes come with fees, deadlines, and one shot at the evidence. Most small teams answer them by hand, between other work.</p>
+<section id="audit"><div class="wrap">
+<h2>The free dispute leak audit</h2>
+<p class="sub">Three ways to start, from least to most effort. Pick whichever suits you.</p>
 <div class="grid g3">
-<div class="card"><div class="stat">$15 + $15</div><p>On Stripe (US pricing) you pay $15 when a dispute arrives, plus $15 to counter it manually. The counter fee comes back only if you win.</p><p class="src">Source: <a href="https://stripe.com/pricing">Stripe pricing</a></p></div>
-<div class="card"><div class="stat">7–21 days</div><p>That's the usual window to respond. Miss it and you lose automatically. You get one submission and can't add files afterward.</p><p class="src">Source: <a href="https://docs.stripe.com/disputes/responding">Stripe: Respond to disputes</a></p></div>
-<div class="card"><div class="stat">30%</div><p>Stripe's own AI option, Smart Disputes, charges 30% of the disputed amount on each dispute it wins. I work for a flat fee instead.</p><p class="src">Source: <a href="https://stripe.com/pricing">Stripe pricing</a></p></div>
-<div class="card"><div class="stat">0.75%</div><p>Card processors generally treat dispute activity above 0.75% as excessive. Won and lost disputes both count, which is why prevention matters as much as winning.</p><p class="src">Source: <a href="https://docs.stripe.com/disputes/measuring">Stripe: Measuring disputes</a></p></div>
-<div class="card"><div class="stat">Visa CE 3.0</div><p>For Visa "card-absent fraud" (10.4) disputes, two earlier undisputed payments from the same card, 120–364 days old, that match the disputed one on at least two data points (IP address or device ID, plus another such as email, account ID or shipping address) can qualify you for Compelling Evidence 3.0. The catch is that you need to be collecting that data.</p><p class="src">Source: <a href="https://docs.stripe.com/disputes/api/visa-ce3">Stripe: Visa CE 3.0</a></p></div>
-<div class="card"><div class="stat">Scattered evidence</div><p>The proof that wins a dispute is usually spread across your helpdesk, your order system, carrier tracking, product logs, and your terms. Pulling it together by hand is exactly what an agent is good at.</p></div>
+<div class="card"><div class="num">1</div><div class="effort">No access at all</div><h3>Send your store URL</h3>
+<p>I review your public checkout, refund and cancellation policies, and statement descriptor, and flag what could turn a confused customer into a chargeback.</p></div>
+<div class="card"><div class="num">2</div><div class="effort">Read-only dispute export</div><h3>Send a CSV of your disputes</h3>
+<p>A read-only export of your last 90 days of disputes from Stripe or Shopify. This gives the full numbers: real counts, amounts and outcomes.</p></div>
+<div class="card"><div class="num">3</div><div class="effort">15-minute call</div><h3>Talk it through</h3>
+<p>Walk me through how you handle disputes today, which tools you use and what you pay. No export needed if you'd rather talk.</p></div>
+</div>
+<div class="card" style="margin-top:18px">
+<h3>What you get back</h3>
+<ul class="ticks">
+<li><b>What disputes cost you:</b> lost sales, dispute fees, and any percentage you pay a dispute tool on wins.</li>
+<li><b>Where they leak:</b> which reason codes lose, which disputes go unanswered or aren't worth fighting, and where your rate sits against the 0.75% and 1.5% lines.</li>
+<li><b>The top fixes:</b> the few changes most likely to cut disputes or win more of them, such as descriptor, renewal reminders or cancel flow.</li>
+<li>A plain "you don't need me" if your numbers don't justify it.</li>
+</ul>
+<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20leak%20audit">Get a free dispute leak audit</a>
 </div>
 </div></section>
 
-<section id="how"><div class="wrap">
-<h2>How the dispute agent works</h2>
-<p class="sub">It's built on your accounts, using restricted keys, and the final decision always stays with you.</p>
-<div class="flow">
-<div class="step"><b>1 · Dispute arrives</b><span>Stripe webhook (<code>charge.dispute.created</code>) or Shopify chargeback</span></div>
-<div class="step"><b>2 · Evidence pulled</b><span>Order, receipt, IP/device, delivery scans, support thread, usage logs, terms accepted</span></div>
-<div class="step"><b>3 · Response drafted</b><span>Matched to reason code (fraud, not received, canceled subscription…); CE 3.0 checked</span></div>
-<div class="step human"><b>4 · You approve in Slack</b><span>Approve, edit, or accept the loss, with the deadline shown on the card</span></div>
-<div class="step"><b>5 · Submitted &amp; tracked</b><span>Stripe via API after approval; Shopify: evidence staged, you click Submit. Weekly report.</span></div>
+<section id="how" class="alt"><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">Built on your accounts with restricted, read-scoped keys. You stay in control of every submission.</p>
+<div class="steps">
+<div class="card"><div class="num">1</div><h3>Audit</h3><p>We start with the free dispute leak audit. If it's worth going further, the $490 paid audit maps your dispute history, evidence gaps and root causes.</p></div>
+<div class="card"><div class="num">2</div><h3>Setup</h3><p>I build the agent in your Stripe or Shopify account. When a dispute arrives, it gathers evidence from your order, helpdesk, app and shipping data and drafts a response matched to the reason code. I also set up prevention fixes that lower your dispute rate.</p></div>
+<div class="card human"><div class="num">3</div><h3>You approve, then it's submitted</h3><p>Every draft goes to your team in Slack. Nothing is submitted until someone on your team approves it. You get a weekly report of disputes received, submitted, won and lost.</p></div>
 </div>
-<p class="small">Independent service. Not affiliated with, or endorsed by, Stripe, Shopify, Visa or Mastercard.</p>
+<p class="small" style="margin-top:18px">Independent service. Not affiliated with, or endorsed by, Stripe, Shopify, Visa or Mastercard.</p>
 </div></section>
 
-<section id="offers" class="free"><div class="wrap">
-<h2>Offers</h2>
-<p class="sub">Suggested prices, fixed up front. No percentage of what you win.</p>
-<div class="grid g3">
-<div class="card"><span class="tag">Start here · free</span><h3 style="margin-top:10px">Dispute mini-audit</h3><div class="price">$0</div>
-<p>A short review of what's public: checkout, refund and return policy, shipping and tracking language, terms, contact info, and descriptor clues.</p>
-<ul class="ticks"><li>Scored checklist with your top 3 fixes</li><li>No access or login needed</li><li>Back to you within 2 business days</li></ul>
-<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20mini-audit">Request it</a></div>
-<div class="card"><span class="tag">Fixed fee</span><h3 style="margin-top:10px">Dispute-Readiness Audit</h3><div class="price">~$490 <small>one-time</small></div>
-<p>A deeper look at your actual dispute history, using read-only Stripe access. Delivered in 5 business days.</p>
-<ul class="ticks"><li>Where and why you lose disputes, by reason code</li><li>Evidence gaps: what you don't capture or send</li><li>Visa CE 3.0 eligibility: are you collecting the data?</li><li>Statement descriptor and refund-policy fixes</li><li>Response templates for your top reason codes</li></ul>
-<a class="btn ghost" href="mailto:priyesh.rk03@gmail.com?subject=Dispute-Readiness%20Audit">Ask about the audit</a></div>
-<div class="card"><span class="tag">Done for you</span><h3 style="margin-top:10px">Dispute Agent</h3><div class="price">~$1,500 <small>setup</small></div><p style="margin-top:-6px"><b>+ ~$300/month</b> to run, monitor and improve it</p>
-<ul class="ticks"><li>Pulls evidence from Stripe/Shopify, your helpdesk and shipping</li><li>Drafts a response for each reason code</li><li>A person approves every submission in Slack</li><li>Deadline alerts so nothing is missed</li><li>Weekly report: received, submitted, won, lost</li></ul>
-<a class="btn ghost" href="mailto:priyesh.rk03@gmail.com?subject=Dispute%20Agent">Talk about a build</a></div>
+<section id="pricing"><div class="wrap">
+<h2>Pricing</h2>
+<p class="sub">Flat and fixed up front. No percentage of what you win on the standard plan.</p>
+<div class="grid g4">
+<div class="card"><span class="tag">Step 1</span><h3 style="margin-top:10px">Dispute leak audit</h3><div class="price">Free</div><p>What disputes cost you, where they leak, and the top fixes.</p></div>
+<div class="card"><span class="tag">Step 2</span><h3 style="margin-top:10px">Paid audit</h3><div class="price">$490 <small>one-time</small></div><p>A full review of your dispute history and root causes. <b>Refunded if it finds under $5k/yr of opportunity.</b></p></div>
+<div class="card"><span class="tag">Step 3</span><h3 style="margin-top:10px">Dispute agent</h3><div class="price">$1,500 <small>setup</small></div><p><b>+ $300/mo</b> to run, monitor and improve it. 30-day exit. You own the code.</p></div>
+<div class="card"><span class="tag">Optional</span><h3 style="margin-top:10px">Performance pricing</h3><div class="price">$150<small>/mo</small></div><p>+ 15% of recovered, <b>capped at $150 per win</b>.</p></div>
 </div>
-<p class="small" style="margin-top:18px">Payment by Wise or Stripe invoice, 50% upfront. No outcome is guaranteed. Issuing banks decide disputes.</p>
+<div class="compare"><b>Compared with the usual fee models:</b> Stripe Smart Disputes takes 30% of each win, and Chargeflow takes 25%. At $300/mo flat, that's less once you win more than about $1,000/mo (vs 30%) or $1,200/mo (vs 25%). Below that, a percentage tool may cost you less, and the audit will say so.</div>
 </div></section>
 
-<section id="about"><div class="wrap about">
+<section id="about" class="alt"><div class="wrap about">
 <div><h2>About me</h2><p class="small">Priyesh Singh<br>Independent Applied AI engineer<br>India (IST), working with US/UK/EU teams</p>
 <p><a href="https://www.linkedin.com/in/priyesh7">LinkedIn</a> · <a href="https://github.com/priyeshrk03">GitHub</a></p></div>
 <div>
-<p>I'm an Applied AI engineer with 5+ years of building production systems, most recently agentic workflows. In my day job at a US car-subscription company, I built a production payment-dispute agent integrated with Stripe, the helpdesk and the messaging stack, with Slack human-in-the-loop approvals used across 11 locations. I also built a compliance follow-up workflow that raised follow-up rates from 70% to 98%.</p>
-<p>As a freelancer I build the same kind of system for other companies, from scratch, on your own accounts and public APIs. I don't reuse any employer code or data. You'll work directly with me, not an agency.</p>
+<p>I'm an Applied AI engineer with 5+ years of building production systems, including agentic workflows and a production payment-dispute agent with Stripe integration and Slack approvals. You'll work directly with me, not an agency.</p>
+<p>I have no client case studies yet, and I won't make any up. That's why the first audit is free and the paid audit is refundable.</p>
 <p class="small">I'm an engineer, not a law firm or a payments company. I don't give legal advice or guarantee results.</p>
 </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
 <h2>FAQ</h2>
-<details><summary>What access do you need?</summary><p>The free mini-audit needs none. The audit uses a Stripe <b>restricted API key with read-only permissions</b> (or a CSV export if you prefer). The agent build uses a restricted key scoped to disputes plus the read access it needs to gather evidence. You create the keys, and you can revoke them at any time.</p></details>
-<details><summary>Does anything get submitted without us?</summary><p>No. Every draft goes to a Slack card for a person on your team to approve, edit or reject. On Stripe, the submission happens only after that approval. You can also choose to submit everything yourself.</p></details>
-<details><summary>How does it work on Shopify?</summary><p>The agent gathers the evidence and stages the response. Shopify's API doesn't reliably submit dispute evidence on its own, so a person clicks <b>Submit</b> in the Shopify admin. That fits the approval model anyway.</p></details>
-<details><summary>How is customer data handled?</summary><p>I use only the data needed for disputes, keep it in your systems or in storage you control where possible, and don't use it for anything else. Raw card numbers are never needed. I'm happy to sign your NDA or DPA, and when the engagement ends, access is removed and any working copies are deleted.</p></details>
-<details><summary>Can you guarantee we'll win more disputes?</summary><p>No. The cardholder's bank decides every dispute. What I can promise is that responses go out on time, match the reason code, and include the evidence you actually have, and that the report shows exactly what happened.</p></details>
-<details><summary>How is this different from Stripe Smart Disputes?</summary><p>Smart Disputes is a good built-in option that charges 30% of each dispute it wins. My agent can also pull evidence Stripe doesn't see, such as helpdesk conversations, product usage and carrier proof. It works on Shopify too, and you pay a flat fee.</p></details>
-<details><summary>You're in India. How do time zones work?</summary><p>Most of the work runs without meetings. The agent works around the clock, and I overlap with US mornings and UK/EU afternoons for calls.</p></details>
+<details><summary>We already use Stripe Smart Disputes.</summary><p>That's fine, and it may be the right choice. Smart Disputes handles eligible disputes automatically and takes 30% of each win, using only the data Stripe has. My agent also uses evidence Stripe doesn't see, such as helpdesk threads, app usage and carrier scans, and works on prevention so fewer disputes happen. If you win under about $1,000/mo, stay on Smart Disputes. The free audit will tell you which side of that line you're on.</p></details>
+<details><summary>We use Chargeflow or another dispute tool.</summary><p>If it's working and 20–25% of wins doesn't bother you, keep it. I'm worth a look if the percentage is getting expensive, if responses feel generic, or if nobody is fixing why disputes happen. The audit can look at your last 90 days next to what your tool did.</p></details>
+<details><summary>What access do you need?</summary><p>The free audit can start with no access at all: just your store URL. For the full numbers, send a read-only dispute export (a CSV). The paid audit and the agent use a Stripe restricted key with read-only permissions, or a Shopify custom app with limited scopes. You create the keys, and you can revoke them at any time. Card numbers are never accessible.</p></details>
+<details><summary>Is my data secure?</summary><p>I use only the data needed for disputes, keep it in your systems or storage you control where possible, and don't use it for anything else. I'm happy to sign your NDA or DPA. When the engagement ends, access is removed and any working copies are deleted.</p></details>
+<details><summary>Does anything get submitted without us?</summary><p>No. Every draft goes to your team for approval, and nothing is submitted until someone approves it. On Shopify, a person clicks Submit in the admin after approval.</p></details>
+<details><summary>What if the AI makes up evidence?</summary><p>The agent drafts only from records pulled from your systems, and each claim points to its source record. Your team reviews every response before it goes out, so nothing reaches the bank unchecked.</p></details>
+<details><summary>Who are you?</summary><p>I'm Priyesh Singh, a solo Applied AI engineer. Being solo is why the setup doesn't depend on me: it runs in your accounts, you own the code and playbooks, and there's a 30-day exit with a handover. If you'd rather run it in-house, I can build it in your repo and hand it over.</p></details>
+<details><summary>Can you guarantee we'll win more disputes?</summary><p>No. The cardholder's bank decides every dispute. What I can promise is that responses go out on time, match the reason code and include the evidence you actually have, and that the weekly report shows exactly what happened.</p></details>
+<details><summary>You're in India. How do time zones work?</summary><p>Most of the work runs without meetings. The agent works around the clock and deadline alerts are automatic. I overlap with US mornings and UK/EU afternoons for calls.</p></details>
 </div></section>
 
 <section class="cta"><div class="wrap">
-<h2>Start with the free mini-audit</h2>
-<p>Send your store URL. Within 2 business days you'll get a scored checklist with your top 3 fixes. You don't need to grant access or book a call.</p>
-<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20mini-audit">Email priyesh.rk03@gmail.com</a>
+<h2>Find out what disputes are costing you</h2>
+<p>Send your store URL, a read-only dispute export, or ask for a 15-minute call. You'll get what disputes cost you, where they leak, and the top fixes. Free.</p>
+<div class="btns">
+<a class="btn" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20leak%20audit">Get a free dispute leak audit</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/priyesh7">Message me on LinkedIn</a>
+</div>
+<p class="small" style="color:#c6d3e6">Or email <a style="color:#fff" href="mailto:priyesh.rk03@gmail.com?subject=Free%20dispute%20leak%20audit">priyesh.rk03@gmail.com</a></p>
 </div></section>
 
-<footer><div class="wrap">© 2026 Priyesh Singh, independent freelancer. Stripe, Shopify, Visa and Mastercard are trademarks of their owners. This site isn't affiliated with them. Facts cited were checked against public Stripe documentation on 21 Oct 2026.</div></footer>
+<footer><div class="wrap">© 2026 Priyesh Singh, independent freelancer. Stripe, Shopify, Visa, Mastercard, Chargeflow and Smart Disputes are trademarks of their owners. This site isn't affiliated with them. Fee figures are vendors' published list prices.</div></footer>
 </body>
 </html>
